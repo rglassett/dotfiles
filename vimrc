@@ -54,7 +54,13 @@ if (&t_Co > 2 || has("gui_running"))
     syntax on
   endif
 
-  colorscheme solarized
+  try
+    colorscheme solarized
+  catch /^Vim\%((\a\+)\)\=:E185:/
+    colorscheme slate
+  catch /^Vim\%((\a\+)\)\=:E185:/
+    colorscheme default
+  endtry
 endif
 
 augroup vimrc

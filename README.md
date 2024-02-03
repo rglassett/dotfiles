@@ -2,28 +2,39 @@
 
 ### Installation
 
-Download and run the install script:
+Install [Homebrew]. Follow the instructions to add it to your `$PATH`.
 
 ```sh
-curl https://raw.githubusercontent.com/rglassett/dotfiles/master/install.sh | sh
-```
+git clone https://github.com/rglassett/dotfiles.git $HOME/.dotfiles
 
-Alternatively, clone the repository, review/edit the dotfiles, and
-install manually.
+# Command line tools
+brew install git \
+    nvm \
+    openssl \
+    rbenv \
+    readline \
+    ruby-build \
+    rcm \
+    tmux \
+    vim \
+    zsh
 
-If you don't already have rcm:
+# GUI applications
+brew install 1password \
+    dropbox \
+    google-chrome \
+    hammerspoon \
+    iterm2 \
+    spectacle
 
-```sh
-brew tap thoughtbot/formulae
-brew install rcm
-```
+mkdir $HOME/.nvm
 
-Then, to install:
-
-```sh
-git clone git@github.com:rglassett/dotfiles.git $HOME/.dotfiles
 env RCRC=$HOME/.dotfiles/rcrc rcup
+
+open $HOME/.iTerm2/Solarized\ Dark\ Deutan.itermcolors
+open $HOME/.iTerm2/Solarized\ Light\ Deutan.itermcolors
+
+vim "+:PlugInstall" "+:qa"
 ```
 
-Much of this configuration is stolen from the [Thoughtbot dotfiles
-repo](https://github.com/thoughtbot/dotfiles).
+[Homebrew]: https://brew.sh/

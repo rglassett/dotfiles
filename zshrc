@@ -16,7 +16,8 @@ git_prompt_info() {
     echo " %{$fg_bold[magenta]%}${ref#refs/heads/}%{$reset_color%}"
   fi
 }
-setopt promptsubst
+
+setopt PROMPT_SUBST
 PS1='${SSH_CONNECTION+"%{$fg_bold[green]%}%n@%m:"}' # ssh username/hostname
 PS1+='%{$fg_bold[blue]%}%c'                         # trailing part of pwd
 PS1+='%{$reset_color%}$(git_prompt_info) '          # current git branch
@@ -59,12 +60,9 @@ prepend_to_path .git/safe/../../bin
 
 export -U PATH
 
-# load autojump
-[[ -s $(brew --prefix)/etc/profile.d/autojump.sh ]] && . $(brew --prefix)/etc/profile.d/autojump.sh
-
 # load nvm
 export NVM_DIR="$HOME/.nvm"
-source "$(brew --prefix nvm)/nvm.sh"
+[ -s "$HOMEBREW_PREFIX/opt/nvm/nvm.sh" ] && source "$HOMEBREW_PREFIX/opt/nvm/nvm.sh"
 
 # aliases
 [[ -f $HOME/.aliases ]] && source $HOME/.aliases
