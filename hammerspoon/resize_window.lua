@@ -1,3 +1,0 @@
--- Command + Shift + H: Snap left (50%)
--- Command + Shift + L: Snap right (50%)
--- Command + Shift + U: Maximize window
