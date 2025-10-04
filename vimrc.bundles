@@ -22,9 +22,6 @@ Plug 'tpope/vim-vinegar'
 Plug 'vim-ruby/vim-ruby'
 Plug 'w0rp/ale'
 
-" Color scheme
-Plug 'altercation/vim-colors-solarized'
-
 " Snipmate engine for Textmate-style snippets
 Plug 'MarcWeber/vim-addon-mw-utils'
 Plug 'tomtom/tlib_vim'
