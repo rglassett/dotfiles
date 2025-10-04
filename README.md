@@ -24,8 +24,7 @@ brew install 1password \
     dropbox \
     google-chrome \
     hammerspoon \
-    iterm2 \
-    spectacle
+    iterm2
 
 mkdir $HOME/.nvm
 
