@@ -29,7 +29,7 @@
 [mergetool "fugitive"]
   cmd = vim -f -c \"Gdiff\" \"$MERGED\"
 [pretty]
-  colored-oneline = format:%Cred%h%Creset %cd %Cblue%an%Creset %s
+  colored-oneline = format:%Cgreen%h%Creset %cs %Cblue%cl%Creset %s
 [pull]
   ff = only
 [push]
