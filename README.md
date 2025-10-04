@@ -31,8 +31,7 @@ mkdir $HOME/.nvm
 
 env RCRC=$HOME/.dotfiles/rcrc rcup
 
-open $HOME/.iTerm2/Solarized\ Dark\ Deutan.itermcolors
-open $HOME/.iTerm2/Solarized\ Light\ Deutan.itermcolors
+open $HOME/.iTerm2/selenized-dark.itermcolors
 
 vim "+:PlugInstall" "+:qa"
 ```

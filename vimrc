@@ -48,6 +48,11 @@ set statusline+=[%l/%L]             " [Current line/total lines]
 set statusline+=\                   " Separator
 set statusline+=%p%%                " Percentage through file
 
+" Prefer 16-color mode, even when 256-color support is available.
+if (&t_Co == 256)
+  set t_Co=16
+endif
+
 " Use syntax highlighting and color scheme when possible
 if (&t_Co > 2 || has("gui_running"))
   if !exists("syntax_on")
@@ -55,7 +60,8 @@ if (&t_Co > 2 || has("gui_running"))
   endif
 
   try
-    colorscheme solarized
+    set background=dark
+    colorscheme selenized
   catch /^Vim\%((\a\+)\)\=:E185:/
     colorscheme slate
   catch /^Vim\%((\a\+)\)\=:E185:/
