@@ -3,4 +3,4 @@
 --order random
 
 <% local = File.join(Dir.home, '.rspec-local') %>
-<%= IO.read(local) if File.exists?(local) %>
+<%= IO.read(local) if File.exist?(local) %>
