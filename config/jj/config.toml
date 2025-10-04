@@ -1,0 +1,8 @@
+[aliases]
+"e" = ["edit"]
+"d" = ["diff"]
+"desc" = ["describe"]
+"g" = ["git"]
+"h" = ["help"]
+"n" = ["next"]
+"p" = ["prev"]
